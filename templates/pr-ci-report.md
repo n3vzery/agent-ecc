@@ -1,16 +1,20 @@
 # PR and CI report template
 
-One line per item, facts only, state wording from the installed locale pack:
+One item per line, facts only, state wording from the installed locale pack. Fixed line shape, marker first, repository name on every line, no grouping headings by repository:
 
-- `#<number> <state wording>` with the item link inline.
-- CI: `CI green, run <run id>` or `CI red, run <run id>`, with the run link inline, only when CI changed or is red. Name the failing job when red.
-- Blocker needing the user: first line of the message, exact step named, repeated until confirmed.
+- `- <marker> <repository> [#<number>](<link>) <state word>[, <delta that matters>]`
+- CI is its own line: `- <marker> <repository> CI red, run [<run id>](<link>), job <failing job>`. CI green only when it changed.
+- Blocker needing the user: first line of the message, above the item lines, exact step named, repeated until confirmed.
 
-Never in a report by default: what a fix does, why it was chosen, candidate reasoning, local-check detail, job ids, unchanged repeats, own triage comments.
+Markers, fixed set: ✅ merged, ❌ not merged or closed without merge, 🔴 CI red, 🟢 CI green only when it changed, 💬 comment, 👀 review, 🆕 opened.
 
-Examples in English:
+Never in a report by default: several items packed into one line, state buried mid-line without a leading marker, what a fix does, why it was chosen, candidate reasoning, local-check detail, job ids, unchanged repeats, own triage comments.
 
-- [#1746](https://example.com/pull/1746) not merged, updated after review. CI red, run [12345678901](https://example.com/actions/runs/12345678901), job build-windows.
-- [#1688](https://example.com/pull/1688) merged.
+Example block in English, fictional repositories and numbers:
+
+- ✅ widgets [#412](https://example.com/widgets/pull/412) merged
+- ❌ widgets [#415](https://example.com/widgets/pull/415) not merged, updated after review
+- 🔴 api-server CI red, run [12345678901](https://example.com/api-server/actions/runs/12345678901), job build-windows
+- 💬 parser [#87](https://example.com/parser/pull/87) comment
 
 Verify before sending: merged or closed only from commit ancestry or the live checks view, run ids copied from the run page, every link inline in the text, the text read once alone.

@@ -1,6 +1,8 @@
 # Reporting
 
-- Reports carry facts only: item number with link and state, CI with run id only when it changed or is red, blockers first.
+- Reports carry facts only, one item per line, in this fixed shape: `- <marker> <repository> [#<number>](<link>) <state word>[, <delta that matters>]`. The marker leads the line, the repository name repeats on every line with no grouping headings, and several items never share one line.
+- The marker set is fixed: ✅ merged, ❌ not merged or closed without merge, 🔴 CI red, 🟢 CI green only when it changed, 💬 comment, 👀 review, 🆕 opened. A CI line reads `- <marker> <repository> CI red, run [<run id>](<link>)`, failing job named when red.
+- Blockers that need the user go first, above the item lines.
 - Report the delta, not the state. An unchanged blocker is reported once, then only when it changes.
 - Own triage comments and bot review rounds being fixed stay in the run record, not in chat.
 - Only observed state is reported. Dispatching work is not progress, and a notification is not a merge.

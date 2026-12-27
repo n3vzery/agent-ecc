@@ -69,6 +69,15 @@ What does depend on language lives in locale packs: how to answer a person in th
 - Memory holds dated facts with sources. A correction replaces the old fact instead of sitting beside it.
 - Third-party skills are code. Check the catalog, surface the risk, and never run their installers unasked.
 
+## What a report looks like
+
+One item per line: state marker first, repository name, number as link, state word. The repository repeats on every line, so merged or not is visible at a glance. See [facts-only-reports](skills/facts-only-reports/SKILL.md) and the [report template](templates/pr-ci-report.md).
+
+- ✅ widgets [#412](https://example.com/widgets/pull/412) merged
+- ✅ widgets [#409](https://example.com/widgets/pull/409) merged
+- 🔴 api-server CI red, run [12345678901](https://example.com/api-server/actions/runs/12345678901), job build-windows
+- 💬 parser [#87](https://example.com/parser/pull/87) comment
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: English for the core, locale packs for language-specific text, no em dash character anywhere, no personal data, and a skill must have been proven in real work before it is proposed.
