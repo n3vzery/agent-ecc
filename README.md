@@ -2,7 +2,7 @@
 
 Skills, rules, templates, and locale packs for personal agents that work like a coordinator with workers, not like a single chat window.
 
-This is for agents that delegate to subagents or workers, run browser tasks, keep scheduled jobs, remember things about their user across sessions, and report back to a person who does not want to babysit them. It is a small, deliberate set: 13 skills that came out of daily use, each one written after the same mistake happened more than once.
+This is for agents that delegate to subagents or workers, run browser tasks, keep scheduled jobs, remember things about their user across sessions, and report back to a person who does not want to babysit them. It is a small, deliberate set: 16 skills that came out of daily use, each one written after the same mistake happened more than once.
 
 ## How this differs from ECC
 
@@ -53,6 +53,9 @@ What does depend on language lives in locale packs: how to answer a person in th
 | [autonomy-boundaries](skills/autonomy-boundaries/SKILL.md) | Act autonomously by default, recover from failures without asking, and ask only about irreversible, costly, deleting, or public steps. |
 | [memory-hygiene](skills/memory-hygiene/SKILL.md) | Keep long-term memory clean: dated facts with sources, corrections instead of duplicates, never secrets, never invented preferences. |
 | [skill-install-safety](skills/skill-install-safety/SKILL.md) | Install third-party skills safely: check the catalog first, surface execution risk, never run installers or hooks unasked. |
+| [continuous-learning](skills/continuous-learning/SKILL.md) | Turn repeated mistakes and corrections into instincts with confidence and evidence, then promote proven instincts into rules or skills on a schedule. |
+| [pre-action-gate](skills/pre-action-gate/SKILL.md) | Stop before irreversible, deleting, public, or costly actions and answer why, what it touches, how to roll back, and whether a smaller step exists. |
+| [learning-gc](skills/learning-gc/SKILL.md) | Audit accumulated instincts, rules, memory, and learned skills monthly, and retire stale or duplicate entries one confirmation at a time with rollback. |
 
 ## Rules and templates
 

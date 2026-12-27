@@ -8,3 +8,4 @@
 - Numbers are date-stamped. Project detail lives in topic files, with a one-line pointer in main memory.
 - Search memory before answering about prior work. A fresh check beats memory, and memory gets corrected in the same pass.
 - A closed topic stays closed until the user explicit word reopens it.
+- Lessons enter as instincts with evidence and confidence from repeats, and promote to rules or skills only after repetition across separate days or a user order. Audit the accumulation monthly and retire stale entries with rollback, one confirmation at a time.
