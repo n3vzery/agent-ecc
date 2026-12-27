@@ -71,11 +71,11 @@ What does depend on language lives in locale packs: how to answer a person in th
 
 ## What a report looks like
 
-One item per line: state marker first, repository name, number as link, state word. The repository repeats on every line, so merged or not is visible at a glance. See [facts-only-reports](skills/facts-only-reports/SKILL.md) and the [report template](templates/pr-ci-report.md).
+One item per line: state marker first, repository name, number as link, state word, and a short subject when the number alone is unclear. The repository repeats on every line, so merged or not is visible at a glance, and lines sort by severity with red first. See [facts-only-reports](skills/facts-only-reports/SKILL.md) and the [report template](templates/pr-ci-report.md).
 
-- ✅ widgets [#412](https://example.com/widgets/pull/412) merged
-- ✅ widgets [#409](https://example.com/widgets/pull/409) merged
 - 🔴 api-server CI red, run [12345678901](https://example.com/api-server/actions/runs/12345678901), job build-windows
+- ❌ widgets [#415](https://example.com/widgets/pull/415) not merged, export dialog focus fix, updated after review
+- ✅ widgets [#412](https://example.com/widgets/pull/412) merged
 - 💬 parser [#87](https://example.com/parser/pull/87) comment
 
 ## Contributing

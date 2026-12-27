@@ -20,4 +20,10 @@ Verification: <exact checks, run ids to record, what counts as green, what remai
 
 Report back: facts and numbers only, links and run ids inline, blockers named with the exact step they guard. A stop on a covered step is unfinished work, not a result: resolve it from this brief or finish it the same day.
 
+Expected report fields:
+- Result: what was done or found, with numbers.
+- Artifacts: file paths, commits, and links, as one list.
+- Tried: routes that did not work, one line each on why, so nobody repeats them.
+- Blockers: what is stuck and the exact step it guards, or none.
+
 <insert templates/style-block.md here>

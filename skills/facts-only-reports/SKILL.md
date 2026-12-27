@@ -19,12 +19,13 @@ Status reports carry only facts the user needs, plain and short. Detail lives in
 
 Every report item is exactly one line, in this fixed order:
 
-`- <marker> <repository> [#<number>](<link>) <state word>[, <delta that matters>]`
+`- <marker> <repository> [#<number>](<link>) <state word>[, <subject>][, <delta that matters>]`
 
 - The state marker comes first, always. Never bury the state mid-line without a marker leading the line.
 - The repository name comes right after the marker and repeats on every line. No grouping headings by repository: each line reads on its own, so the reader sees the repository and whether it merged at a glance.
 - The item number is the link. The state word follows in the installed locale pack wording.
-- After the state word, only the delta that matters: comment, review, updated after review, the failing job. Nothing else.
+- After the state word, an optional short subject of 3 to 5 words, only when the number alone does not say what the item is about. Then only the delta that matters: comment, review, updated after review, the failing job. Nothing else.
+- Sort lines by severity, not by repository or time: blockers and 🔴 first, then ❌, then ✅ and the rest. The worst news is read first.
 - One item, one line. Never pack several items into one line separated by commas.
 - A CI line is its own line in the same shape: `- <marker> <repository> CI red, run [<run id>](<link>)`, with the failing job named when red. CI green is reported only when it changed.
 - A blocker that needs the user action stays first in the message, above the item lines.
@@ -41,9 +42,9 @@ The marker set is fixed and the same in every file:
 
 Example block, fictional repositories and numbers:
 
-- ✅ widgets [#412](https://example.com/widgets/pull/412) merged
-- ✅ widgets [#409](https://example.com/widgets/pull/409) merged
 - 🔴 api-server CI red, run [12345678901](https://example.com/api-server/actions/runs/12345678901), job build-windows
+- ❌ widgets [#415](https://example.com/widgets/pull/415) not merged, export dialog focus fix, updated after review
+- ✅ widgets [#412](https://example.com/widgets/pull/412) merged
 - 💬 parser [#87](https://example.com/parser/pull/87) comment
 
 ## Delta, not state

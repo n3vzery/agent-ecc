@@ -22,4 +22,4 @@ Copy the shape of an existing pack, for example [locales/en](locales/en/README.m
 - No personal data: no email addresses, wallet addresses, chat or account identifiers, private project names, or facts about a specific user. Generalize the mechanism, keep the example invented.
 - No installers, hooks, or scripts that run on install. This repository installs by copying folders.
 - Code and comments are in English. Non-English text lives only inside its locale pack.
-- Commit titles: imperative, at most 50 characters, no final period. The body explains why, wrapped near 72 characters.
+- Commit titles: imperative and capitalized, 50 characters is the target and 72 is the hard ceiling, no final period. Conventional Commits only where a repository uses it or generates its changelog automatically. The body explains why, wrapped near 72 characters, as a paragraph plus bullets only for parallel changes, with a Fixes #N trailer as the last paragraph when there is an issue.

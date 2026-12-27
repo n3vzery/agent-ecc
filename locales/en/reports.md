@@ -4,9 +4,9 @@ Locale pack for agent-ecc, English. The core stays English, this file fixes the 
 
 ## Line shape
 
-One item per line, fixed order: marker first, repository name, item number as link, state word, then only the delta that matters. The repository name repeats on every line, no grouping headings by repository, several items never share one line.
+One item per line, fixed order: marker first, repository name, item number as link, state word, an optional short subject of 3 to 5 words when the number alone does not say what the item is about, then only the delta that matters. The repository name repeats on every line, no grouping headings by repository, several items never share one line. Sort lines by severity: blockers and 🔴 first, then ❌, then ✅ and the rest.
 
-`- <marker> <repository> [#<number>](<link>) <state word>[, <delta>]`
+`- <marker> <repository> [#<number>](<link>) <state word>[, <subject>][, <delta>]`
 
 Markers, fixed set: ✅ merged, ❌ not merged or closed without merge, 🔴 CI red, 🟢 CI green only when it changed, 💬 comment, 👀 review, 🆕 opened.
 
@@ -18,9 +18,9 @@ Markers, fixed set: ✅ merged, ❌ not merged or closed without merge, 🔴 CI 
 
 Example block, fictional repositories and numbers:
 
-- ✅ widgets [#412](https://example.com/widgets/pull/412) merged
-- ❌ widgets [#415](https://example.com/widgets/pull/415) not merged, updated after review
 - 🔴 api-server CI red, run [12345678901](https://example.com/api-server/actions/runs/12345678901), job build-windows
+- ❌ widgets [#415](https://example.com/widgets/pull/415) not merged, export dialog focus fix, updated after review
+- ✅ widgets [#412](https://example.com/widgets/pull/412) merged
 - 💬 parser [#87](https://example.com/parser/pull/87) comment
 
 ## Shape rules
